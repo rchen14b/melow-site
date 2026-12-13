@@ -547,3 +547,6 @@ figcaption { margin-top: 14px; text-align: center; color: var(--ink-faint); font
   .doc { margin-top: 26px; padding: 4px 20px 26px; border-radius: 26px; }
   article h1 { font-size: 30px; }
 }
+
+/* A link to another page, under a section. */
+.more-link { text-align: center; margin: 26px 0 0; font-size: 15.5px; }

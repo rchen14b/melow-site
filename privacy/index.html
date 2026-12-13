@@ -17,9 +17,11 @@
     <nav class="nav-pill glass" aria-label="Melow">
       <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30">Melow</a>
       <ul class="nav-links">
+        <li><a href="../#new">New</a></li>
         <li><a href="../#landscape">Landscape</a></li>
         <li><a href="../#shelf">Shelf</a></li>
         <li><a href="../#player">Player</a></li>
+        <li><a href="../#duo"><span class="long">iPhone </span>Duo</a></li>
         <li><a href="../#mac">Mac</a></li>
         <li><a href="../#languages">Languages</a></li>
         <li><a href="../#more">Features</a></li>
@@ -30,9 +32,11 @@
     </nav>
     <div class="nav-menu glass" id="nav-menu">
       <ul>
+        <li><a href="../#new">New</a></li>
         <li><a href="../#landscape">Landscape</a></li>
         <li><a href="../#shelf">Shelf</a></li>
         <li><a href="../#player">Player</a></li>
+        <li><a href="../#duo">iPhone Duo</a></li>
         <li><a href="../#mac">Mac</a></li>
         <li><a href="../#languages">Languages</a></li>
         <li><a href="../#more">Features</a></li>
@@ -40,6 +44,7 @@
       </ul>
       <div class="minor">
         <a href="../support/">Support</a>
+        <a href="../changelog/">Changelog</a>
         <a href="../privacy/" aria-current="page">Privacy</a>
         <a href="../terms/">Terms</a>
       </div>
@@ -49,7 +54,7 @@
   <div class="wrap">
     <article class="doc glass">
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective October 16, 2026</p>
+      <p class="updated">Effective December 13, 2026</p>
 
       <div class="summary">
         <p><strong>In short:</strong> Melow has no account, no server, no analytics and no ads. It does not collect, sell or share your personal data, and it does not track you.</p>
@@ -71,6 +76,10 @@
       <p>The player can show the words of the song playing, from <a href="https://lrclib.net">LRCLIB</a>, a free, community-maintained lyrics database. To find them, Melow sends LRCLIB the song’s title, artist, album and length. It does not send your name, your Apple Account, your library, or any device or advertising identifier. As with any request on the internet, LRCLIB’s servers see the network (IP) address it comes from.</p>
       <p>Lyrics Melow has already fetched may be kept in a cache on your device so they appear quickly next time. You can turn lyrics off in Melow’s Settings, and Melow then makes no requests to LRCLIB.</p>
 
+      <h2>Your own music files</h2>
+      <p>From version 1.1.0, Melow can also play music files you add: a folder on your device, a folder in iCloud Drive, or a network drive (an SMB share on a NAS or a computer). Melow reads those files on your device, to list them and to read their names, covers and lyrics, and it keeps that index on your device. The files and the index are never sent to me or to anyone else. When you delete a song or an album in Melow, its files are deleted from the folder or drive they are in.</p>
+      <p>To reach a network drive, Melow asks for your permission to use the local network, and connects only to the drives you add. The drives you add are kept in your own iCloud (iCloud key-value storage) and their passwords in your iCloud Keychain, so they reach your other devices signed in to the same Apple Account; neither ever reaches me. Songs in iCloud Drive come to your device through Apple’s iCloud Drive, under your own Apple Account. For your files’ lyrics, Melow uses the lyrics in the files first, and otherwise asks LRCLIB as described above.</p>
+
       <h2>Purchases</h2>
       <p>Melow Pro is bought through the App Store. Apple processes the payment. Melow only checks, on your device, what your Apple Account is entitled to; it never sees your payment details. Apple’s handling of purchases is covered by Apple’s Privacy Policy.</p>
 
@@ -80,7 +89,7 @@
       <h2>What Melow does not do</h2>
       <ul>
         <li>It does not collect personal data, and I run no server that could receive any.</li>
-        <li>It contains no analytics, advertising or tracking code, and no third-party SDKs.</li>
+        <li>It contains no analytics, advertising or tracking code. The only code from others in Melow is open-source software for network drives (see Support), which talks only to the drives you add.</li>
         <li>It does not track you across other companies’ apps or websites.</li>
         <li>It does not sell or share information about you with anyone.</li>
       </ul>
@@ -89,7 +98,7 @@
       <p>Melow is not directed at children under 13, and it does not knowingly collect information from anyone, including children.</p>
 
       <h2>Keeping and deleting information</h2>
-      <p>Melow keeps information only on your device. Deleting Melow removes its settings and caches. Your Apple Music library and favorites are kept by Apple and managed in the Music app. Since I hold no information about you, there is nothing for me to delete; if you have a question about this, write to me at the address below.</p>
+      <p>Melow keeps information only on your device and, for the network drives you add, in your own iCloud. Deleting Melow removes its settings, caches and the index of your files; the files themselves stay where they are. Your Apple Music library and favorites are kept by Apple and managed in the Music app. Since I hold no information about you, there is nothing for me to delete; if you have a question about this, write to me at the address below.</p>
 
       <h2>Changes to this policy</h2>
       <p>If this policy changes, the new version will be posted on this page with a new effective date. Significant changes will also be noted in Melow’s release notes.</p>
@@ -103,6 +112,7 @@
         <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30">Melow</a>
         <nav aria-label="About Melow">
           <a href="../support/">Support</a>
+          <a href="../changelog/">Changelog</a>
           <a href="../privacy/">Privacy Policy</a>
           <a href="../terms/">Terms of Use</a>
         </nav>

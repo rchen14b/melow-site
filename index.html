@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Melow</title>
-  <meta name="description" content="Melow plays your Apple Music as a shelf of CDs on iPhone, iPad and Mac, and it is built for your iPhone held sideways too.">
+  <meta name="description" content="Melow plays your Apple Music, and your own music files, as a shelf of CDs on iPhone, iPad and Mac, with a record player you play by the needle. Built for your iPhone held sideways too.">
   <meta property="og:title" content="Melow: your Apple Music, on a shelf of CDs">
   <meta property="og:description" content="Flip through your albums like a real shelf, open a case to see the songs, and play from a record you can hold. Upright or sideways.">
   <meta property="og:image" content="https://rchen14b.github.io/melow-site/media/sideways-shelf.jpg">
@@ -21,6 +21,7 @@
     <nav class="nav-pill glass" aria-label="Melow">
       <a class="brand" href="#top"><img src="icon.png" alt="" width="30" height="30">Melow</a>
       <ul class="nav-links">
+        <li><a href="#new">New</a></li>
         <li><a href="#landscape">Landscape</a></li>
         <li><a href="#shelf">Shelf</a></li>
         <li><a href="#player">Player</a></li>
@@ -35,6 +36,7 @@
     </nav>
     <div class="nav-menu glass" id="nav-menu">
       <ul>
+        <li><a href="#new">New</a></li>
         <li><a href="#landscape">Landscape</a></li>
         <li><a href="#shelf">Shelf</a></li>
         <li><a href="#player">Player</a></li>
@@ -46,6 +48,7 @@
       </ul>
       <div class="minor">
         <a href="support/">Support</a>
+        <a href="changelog/">Changelog</a>
         <a href="privacy/">Privacy</a>
         <a href="terms/">Terms</a>
       </div>
@@ -60,7 +63,7 @@
       <p class="lede">Flip through your albums like a real shelf, open a case to see the songs inside, and play from a record you can hold. On iPhone, iPad and Mac, upright or sideways.</p>
       <div class="badges">
         <a class="pill accent" href="#pricing">Free to use</a>
-        <span class="pill glass">Coming to the App Store</span>
+        <a class="pill glass" href="https://apps.apple.com/app/id6823794505">On the App Store</a>
       </div>
       <figure class="hero-video">
         <video class="shot wide-phone" autoplay muted loop playsinline preload="metadata"
@@ -70,6 +73,52 @@
         </video>
         <figcaption>Melow on iPhone, held sideways. A flick, a glide, and a case that opens.</figcaption>
       </figure>
+    </section>
+
+    <section class="showcase" id="new">
+      <p class="eyebrow glass">New in 1.1.0 · Coming soon</p>
+      <h2>A record player, needle and all</h2>
+      <div class="prose">
+        <p>Switch the player to the record and Melow lays your album out as an LP: the sleeve, the record turning on the platter, and a tonearm whose needle is the progress. It creeps through the grooves as the song plays. Drag it anywhere to jump there, set it down on a stopped record to play from that spot, and lift it off to pause. The line being sung shows underneath, upright or sideways, and you choose the tonearm: metal, glass or brass.</p>
+      </div>
+      <div class="duo-phones">
+        <figure>
+          <img class="shot phone" src="media/phone-turntable.jpg" width="640" height="1391" loading="lazy"
+               alt="The record player on an upright iPhone: the album's sleeve, its cover Hokusai's Red Fuji, above a black record turning with the same painting on its label, the tonearm at the bottom right with its needle in the grooves, and the line being sung below.">
+          <figcaption>The sleeve above, the record turning below</figcaption>
+        </figure>
+        <figure>
+          <img class="shot phone" src="media/phone-tonearm.jpg" width="640" height="1391" loading="lazy"
+               alt="Melow's Tonearm settings on an iPhone: four finishes, Metal, Glass Tube, Glass and Brass, each shown on a record.">
+          <figcaption>Choose your tonearm</figcaption>
+        </figure>
+      </div>
+      <figure class="solo">
+        <img class="shot wide-phone" src="media/sideways-turntable.jpg" width="1400" height="644" loading="lazy"
+             alt="The record player on a sideways iPhone: the sleeve, its cover Hokusai's Great Wave, on the left, the record turning on the right under a brass tonearm, and the line being sung beneath.">
+        <figcaption>Sideways: the sleeve and the record side by side</figcaption>
+      </figure>
+    </section>
+
+    <section class="showcase" id="your-music">
+      <p class="eyebrow glass">New in 1.1.0 · Coming soon</p>
+      <h2>Your own music, beside Apple Music</h2>
+      <div class="prose">
+        <p>Add a folder on your iPhone, iPad or Mac, a folder in iCloud Drive, or a drive on your network, such as a NAS or a computer sharing music over SMB. Your own MP3, AAC, Apple Lossless, FLAC, WAV and AIFF files then stand on the same shelves as Apple Music, with their names, covers and lyrics read from the files themselves, and they play on the same record. When an album is in both, show both or prefer one. Songs in iCloud Drive come down as you play them, or a whole album at once, and the drives you add reach your other devices through iCloud. No Apple Music? Your own files are enough.</p>
+      </div>
+      <div class="duo-phones">
+        <figure>
+          <img class="shot phone" src="media/phone-own-music.jpg" width="640" height="1391" loading="lazy"
+               alt="Melow's first screen on an iPhone: Connect Apple Music, and under Or play your own music, Add a Network Drive, Add a Folder and Try the Demo Library.">
+          <figcaption>Apple Music, a network drive or a folder</figcaption>
+        </figure>
+        <figure>
+          <img class="shot phone" src="media/phone-player.jpg" width="640" height="1391" loading="lazy"
+               alt="The player on an upright iPhone: the jewel case, its cover Hokusai's Great Wave, with the song's Japanese title upright down its spine, a progress bar, and lyrics running beneath.">
+          <figcaption>Played on the same record, with lyrics</figcaption>
+        </figure>
+      </div>
+      <p class="more-link"><a href="changelog/">Everything new in each version, in the changelog</a></p>
     </section>
 
     <section class="showcase" id="landscape">
@@ -264,7 +313,7 @@
         <div class="card glass">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.6"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></span>
           <h3>Yours alone</h3>
-          <p>Melow plays through your own Apple Music. No sign-up, no ads, no tracking.</p>
+          <p>Melow plays your own Apple Music and, from 1.1.0, your own music files. No sign-up, no ads, no tracking.</p>
         </div>
       </div>
     </section>
@@ -273,7 +322,7 @@
       <p class="eyebrow glass">Melow Pro</p>
       <h2>Playing is free. Melow Pro adds the record.</h2>
       <div class="card glass">
-        <p>Your shelf, opening a case and playing your music are free. Melow Pro adds the record player, its lyrics and the widgets. Try it free for a week, then keep it by the month, or once for good. One purchase covers your iPhone, iPad and Mac.</p>
+        <p>Your shelf, opening a case and playing your music are free. Melow Pro adds the record player and its turntable, lyrics, the widgets and, from 1.1.0, your own music files. Try it free for a week, then keep it by the month, or once for good. One purchase covers your iPhone, iPad and Mac.</p>
         <div class="plans">
           <div class="plan">
             <h3>Monthly</h3>
@@ -289,13 +338,14 @@
       </div>
     </section>
 
-    <p class="note">Screens show Melow's built-in demo albums: made-up artists and songs, with covers from public-domain paintings in the open-access collections of <a href="https://www.metmuseum.org/hubs/open-access">The Metropolitan Museum of Art</a> and the <a href="https://www.artic.edu/open-access/open-access-images">Art Institute of Chicago</a>. In your copy, the shelf is your own Apple Music library.</p>
+    <p class="note">Screens show Melow's built-in demo albums: made-up artists and songs, with covers from public-domain paintings in the open-access collections of <a href="https://www.metmuseum.org/hubs/open-access">The Metropolitan Museum of Art</a> and the <a href="https://www.artic.edu/open-access/open-access-images">Art Institute of Chicago</a>. In your copy, the shelf is your own Apple Music library and music files.</p>
 
     <footer class="site-footer">
       <div class="foot glass">
         <a class="brand" href="#top"><img src="icon.png" alt="" width="30" height="30">Melow</a>
         <nav aria-label="About Melow">
           <a href="support/">Support</a>
+          <a href="changelog/">Changelog</a>
           <a href="privacy/">Privacy Policy</a>
           <a href="terms/">Terms of Use</a>
         </nav>

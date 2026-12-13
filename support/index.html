@@ -17,22 +17,26 @@
     <nav class="nav-pill glass" aria-label="Melow">
       <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30">Melow</a>
       <ul class="nav-links">
+        <li><a href="../#new">New</a></li>
         <li><a href="../#landscape">Landscape</a></li>
         <li><a href="../#shelf">Shelf</a></li>
         <li><a href="../#player">Player</a></li>
+        <li><a href="../#duo"><span class="long">iPhone </span>Duo</a></li>
         <li><a href="../#mac">Mac</a></li>
         <li><a href="../#languages">Languages</a></li>
         <li><a href="../#more">Features</a></li>
         <li><a href="../#pricing">Pricing</a></li>
       </ul>
-      <a class="nav-button" href="../support/" aria-current="page">Support</a>
+      <a class="nav-button" href="../support/">Support</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"></button>
     </nav>
     <div class="nav-menu glass" id="nav-menu">
       <ul>
+        <li><a href="../#new">New</a></li>
         <li><a href="../#landscape">Landscape</a></li>
         <li><a href="../#shelf">Shelf</a></li>
         <li><a href="../#player">Player</a></li>
+        <li><a href="../#duo">iPhone Duo</a></li>
         <li><a href="../#mac">Mac</a></li>
         <li><a href="../#languages">Languages</a></li>
         <li><a href="../#more">Features</a></li>
@@ -40,6 +44,7 @@
       </ul>
       <div class="minor">
         <a href="../support/" aria-current="page">Support</a>
+        <a href="../changelog/">Changelog</a>
         <a href="../privacy/">Privacy</a>
         <a href="../terms/">Terms</a>
       </div>
@@ -65,12 +70,21 @@
       </ul>
       <p>Give it a few minutes to download a large library, then reopen Melow.</p>
 
+      <h2>Your own music files (from 1.1.0)</h2>
+      <p>In Settings › Sources, tap Add a Folder… for a folder on your device or in iCloud Drive, or Add a Network Drive… for an SMB share on a NAS or a computer (its address, the share and, if it needs one, a user name and password). Melow reads the MP3, AAC, Apple Lossless, FLAC, WAV and AIFF files in it, with their tags, covers and lyrics, and puts their albums on your shelves.</p>
+      <ul>
+        <li><strong>An album shows twice.</strong> When an album is in your files and in Apple Music, Settings › Duplicate Albums shows both, or the one you prefer.</li>
+        <li><strong>Songs from iCloud Drive show their file names.</strong> Songs that aren’t on your device yet are listed by name until you play them. To read a whole album at once, open it, tap ⋯ and choose <strong>Download from iCloud</strong>.</li>
+        <li><strong>A network drive won’t connect.</strong> Check that your device is on the same network and that Melow may use the local network (Settings › Privacy &amp; Security › Local Network). Drives you add reach your other devices through iCloud.</li>
+        <li><strong>New files don’t appear.</strong> Melow looks again when it opens (after half an hour away); to look now, tap the folder or drive in Settings › Sources, then Scan Again.</li>
+      </ul>
+
       <h2>A song will not play</h2>
       <p>Songs from the Apple Music catalog need an active Apple Music subscription, and some music is not available in every country. Songs in your own library play without one.</p>
 
       <h2>Melow Pro</h2>
       <h3>What is free, and what is Melow Pro?</h3>
-      <p>Browsing your shelves, opening a case and playing your music are free. Melow Pro adds the record player page, lyrics and widgets. New subscribers to the monthly plan can try it free for a week.</p>
+      <p>Browsing your shelves, opening a case and playing your music are free. Melow Pro adds the record player page and its turntable, lyrics, widgets and, from 1.1.0, your own music files. New subscribers to the monthly plan can try it free for a week.</p>
       <h3>How do I cancel the monthly plan?</h3>
       <p>On iPhone and iPad: Settings › your name › Subscriptions › Melow. On a Mac: App Store › your name › Account Settings › Subscriptions › Manage. You can also get there from Melow’s Settings. Melow Pro stays unlocked until the end of the period you have paid for.</p>
       <h3>I bought Melow Pro, but another device asks me to buy it again</h3>
@@ -83,6 +97,9 @@
       <h2>Lyrics</h2>
       <p>Lyrics come from <a href="https://lrclib.net">LRCLIB</a>, a free, community-maintained database. A song may have no lyrics there yet, or lyrics without timing; you can add or correct them on LRCLIB. Lyrics can be turned off in Melow’s Settings.</p>
 
+      <h2>Open-source software</h2>
+      <p>From version 1.1.0, Melow connects to network drives with <a href="https://github.com/amosavian/AMSMB2">AMSMB2</a> © Amir Abbas Mousavian and <a href="https://github.com/sahlberg/libsmb2">libsmb2</a> © Ronnie Sahlberg. Both are used under the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU Lesser General Public License, version 2.1</a>, as a separate dynamic library that can be replaced. Their source code is at the links above; for the exact versions Melow uses, write to the address below. Melow’s Settings › About › Open-Source Software says the same.</p>
+
       <h2>Getting in touch</h2>
       <p>Email <a href="mailto:melow_player@icloud.com">melow_player@icloud.com</a>. It helps to include your device, its system version, and Melow’s version (shown at the bottom of Melow’s Settings).</p>
     </article>
@@ -92,6 +109,7 @@
         <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30">Melow</a>
         <nav aria-label="About Melow">
           <a href="../support/">Support</a>
+          <a href="../changelog/">Changelog</a>
           <a href="../privacy/">Privacy Policy</a>
           <a href="../terms/">Terms of Use</a>
         </nav>
