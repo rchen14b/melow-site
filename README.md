@@ -9,4 +9,5 @@ a small script for the nav bar, with no build step. These addresses are linked f
 and its purchase screen, and given in App Store Connect, so keep the paths stable.
 
 Each page carries the same nav bar and footer; add a new version to the changelog with each release
-(1.1.0 is marked "Coming soon" on the home page and in the changelog until it is out).
+(a version is marked "Coming soon" on the home page and in the changelog until it is out, then
+gets its release date).
