@@ -3,16 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Melow</title>
-  <meta name="description" content="Melow plays your Apple Music, and your own music files, as a shelf of CDs on iPhone, iPad and Mac, with a record player you play by the needle. Built for your iPhone held sideways too.">
-  <meta property="og:title" content="Melow: your Apple Music, on a shelf of CDs">
-  <meta property="og:description" content="Flip through your albums like a real shelf, open a case to see the songs, and play from a record you can hold. Upright or sideways.">
+  <title>Melow: a vinyl &amp; CD music player for iPhone, iPad and Mac</title>
+  <meta name="description" content="Melow plays your Apple Music and your own FLAC and NAS files as CD cases you flip through and vinyl records you play. Free on iPhone, iPad and Mac.">
+  <link rel="canonical" href="https://rchen14b.github.io/melow-site/">
+  <meta property="og:title" content="Melow: your music as CDs and vinyl">
+  <meta property="og:description" content="Flip through your albums as CD cases, open one to see its songs, and play it on a record player, needle and all. Apple Music and your own files.">
   <meta property="og:image" content="https://rchen14b.github.io/melow-site/media/sideways-shelf.jpg">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <meta name="theme-color" content="#f2efeb" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1b1c1e" media="(prefers-color-scheme: dark)">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Melow - Music Player",
+    "alternateName": "Melow",
+    "operatingSystem": "iOS, iPadOS, macOS",
+    "applicationCategory": "MusicApplication",
+    "description": "A music player for Apple Music and your own FLAC, MP3 and NAS music files: your albums as CD cases you flip through and vinyl records you play, with lyrics, widgets and CarPlay.",
+    "url": "https://rchen14b.github.io/melow-site/",
+    "downloadUrl": "https://apps.apple.com/app/id6823794505",
+    "image": "https://rchen14b.github.io/melow-site/icon.png",
+    "inLanguage": ["en", "es", "fr", "ja", "ko", "zh-Hans", "zh-Hant"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
   <script>document.documentElement.classList.add("js")</script>
   <script src="site.js" defer></script>
 </head>
@@ -23,7 +40,7 @@
       <ul class="nav-links">
         <li><a href="#new">New</a></li>
         <li><a href="#landscape">Landscape</a></li>
-        <li><a href="#shelf">Shelf</a></li>
+        <li><a href="#shelf">Albums</a></li>
         <li><a href="#player">Player</a></li>
         <li><a href="#duo"><span class="long">iPhone </span>Duo</a></li>
         <li><a href="#mac">Mac</a></li>
@@ -38,7 +55,7 @@
       <ul>
         <li><a href="#new">New</a></li>
         <li><a href="#landscape">Landscape</a></li>
-        <li><a href="#shelf">Shelf</a></li>
+        <li><a href="#shelf">Albums</a></li>
         <li><a href="#player">Player</a></li>
         <li><a href="#duo">iPhone Duo</a></li>
         <li><a href="#mac">Mac</a></li>
@@ -59,8 +76,8 @@
     <section class="hero">
       <img src="icon.png" alt="Melow's icon: a black vinyl record on a peach tile">
       <h1>Melow</h1>
-      <p class="tagline">Your Apple Music, on a shelf of CDs.</p>
-      <p class="lede">Flip through your albums like a real shelf, open a case to see the songs inside, and play from a record you can hold. On iPhone, iPad and Mac, upright or sideways.</p>
+      <p class="tagline">Your music as CDs and vinyl.</p>
+      <p class="lede">Melow plays your Apple Music and your own music files, from folders, iCloud Drive or a NAS. Flip through your albums as CD cases, open one to see its songs, and play it on a record player, needle and all. On iPhone, iPad and Mac, upright or sideways.</p>
       <div class="badges">
         <a class="pill accent" href="#pricing">Free to use</a>
         <a class="pill glass" href="https://apps.apple.com/app/id6823794505">On the App Store</a>
@@ -143,7 +160,7 @@
 
     <section class="showcase" id="shelf">
       <p class="eyebrow glass">The shelf</p>
-      <h2>A shelf you can flip through</h2>
+      <h2>Flip through your albums like CDs</h2>
       <div class="prose">
         <p>Albums and playlists stand as real jewel cases, each spine printed in its cover's own colour. Tap the case in front of you and its lid swings open on the hinge, with the songs inside.</p>
       </div>
@@ -293,7 +310,7 @@
         <div class="card glass">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10.5v3M8 7.5v9M12 4.5v15M16 8.5v7M20 10.5v3"/></svg></span>
           <h3>Control Center and Siri</h3>
-          <p>Play or pause from Control Center, or just ask: “Play Recently Added in Melow.”</p>
+          <p>Play or pause from Control Center, or just ask: “Play Recently Added in Melow.” Play Next and Add to Queue from any song or album.</p>
         </div>
         <div class="card glass">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 5.5h15M4.5 10h10"/><path d="M4.5 14.5h15" stroke-width="2.8"/><path d="M4.5 19h8"/></svg></span>
@@ -301,9 +318,9 @@
           <p>Timed lyrics light up line by line; tap one to jump there.</p>
         </div>
         <div class="card glass">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4.8v5.4l4.6-2.7z" fill="currentColor"/><path d="M11.5 7.5h8.5M4 13.5h16M4 19h16"/></svg></span>
-          <h3>Your queue, your library</h3>
-          <p>Play Next, Add to Queue and Add to Library, from any song or album.</p>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 15V11.8l1.7-4.4A2 2 0 0 1 8.6 6h6.8a2 2 0 0 1 1.9 1.4L19 11.8V15"/><rect x="3.5" y="11.5" width="17" height="5" rx="1.6"/><path d="M6 16.5v2.2M18 16.5v2.2"/><circle cx="7.5" cy="14" r="0.9" fill="currentColor"/><circle cx="16.5" cy="14" r="0.9" fill="currentColor"/></svg></span>
+          <h3>CarPlay</h3>
+          <p>Recently Played, Albums, Playlists and your own music on your car’s screen, with their covers and Now Playing. Free, coming in 1.1.2.</p>
         </div>
         <div class="card glass">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="14" height="10" rx="1.6"/><path d="M1.5 18h12"/><rect x="16.5" y="9" width="6" height="11" rx="1.6"/></svg></span>
@@ -334,7 +351,7 @@
             <p>Melow Pro for good, with one payment.</p>
           </div>
         </div>
-        <p class="small">Melow works with Apple Music. Your library plays with or without an Apple Music subscription; the Apple Music catalog needs one. Melow Pro is separate from Apple Music.</p>
+        <p class="small">Melow works with Apple Music and with your own music files. Apple Music in Melow needs an Apple Music subscription; Melow Pro is separate from it.</p>
       </div>
     </section>
 
